@@ -10,3 +10,4 @@ This project applies **Deep Learning (U-Net)** to classify land cover types from
 - 
 ## Example Result
 ![Sample Prediction](image/1.png)
+![Sample Prediction](image/2.png)
