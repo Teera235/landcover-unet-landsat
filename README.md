@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="Land cover U-Net: pixel by pixel land cover from Landsat" width="100%">
+  <img src="docs/images/kerinci_3d.jpg" alt="Lake Kerinci in Sumatra in 3D from a Sentinel-2 image and the Copernicus DEM" width="100%">
 </p>
+<p align="center"><sub>The study area, Lake Kerinci in Sumatra, from a real Sentinel-2 image draped on a 30 m elevation model (height x1.5).</sub></p>
 
 <p align="center">
   <img alt="model" src="https://img.shields.io/badge/model-U--Net-222222?style=flat-square">
@@ -23,6 +24,8 @@ Land cover maps are the base layer for most environmental and agricultural work,
 This notebook walks through the full loop on real data: build training patches from an existing land cover map, train a U-Net, check it with a confusion matrix, and predict a full scene.
 
 ## How it works
+
+<img src="docs/images/hero.png" alt="Land cover U-Net: pixel by pixel land cover from Landsat" width="100%">
 
 ![Landsat and a labelled map become patches, a U-Net is trained and applied to the whole scene. Diagram by the author.](docs/images/pipeline.png)
 
